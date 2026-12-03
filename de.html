@@ -72,7 +72,11 @@
 
   <h2>Lokale 3D-Modellverarbeitung und Verlauf</h2>
   <p>MeshForge ist ein offline-fähiges 3D-CAD- und Mesh-Inspektionswerkzeug. Alle über die Android-Dateiauswahl oder das Teilen-Menü geöffneten Dateien (z. B. STL, 3MF, OBJ, PLY, GLB, glTF, FBX, STEP, IGES, G-Code, Punktwolken oder Archive) werden ausschließlich lokal auf deinem Android-Gerät analysiert, auf Wandstärke und Druckbarkeit geprüft, repariert und gerendert.</p>
-  <p>MeshForge lädt niemals 3D-Dateien oder CAD-Konstruktionen auf fremde Server hoch, benötigt kein Benutzerkonto und betreibt keine eigene Telemetrie. Vorschaubilder und Verlaufsdaten liegen nur im privaten App-Speicher deines Geräts. Die App fordert keine Kamera-, Standort-, Kontakt-, Gesundheits- oder Mikrofonberechtigungen an.</p>
+  <p>MeshForge lädt niemals 3D-Dateien oder CAD-Konstruktionen auf fremde Server hoch, benötigt kein Benutzerkonto und betreibt keine eigene Telemetrie. Vorschaubilder und Verlaufsdaten liegen nur im privaten App-Speicher deines Geräts. Die App fordert keine Standort-, Kontakt-, Gesundheits- oder Mikrofonberechtigungen an.</p>
+
+  <h2>Optionale 1:1-AR-Kamera-Vorschau &amp; lokaler Drucker-Upload (LAN)</h2>
+  <p>Für die optionale Ansicht <strong>AR 1:1-Maßstab</strong> fragt MeshForge die Kameraberechtigung ausschließlich lokal über Google ARCore an, um das aktuelle 3D-Modell maßstabsgetreu auf einem Tisch darzustellen. Es werden keinerlei Kamerabilder oder Videos gespeichert oder hochgeladen.</p>
+  <p>Wenn du in den Einstellungen optional einen 3D-Drucker im lokalen Netzwerk (OctoPrint, Klipper / Moonraker oder Bambu LAN) hinterlegst, überträgt MeshForge die exportierte Datei auf ausdrücklichen Wunsch direkt im lokalen WLAN an die von dir eingegebene Drucker-Adresse.</p>
 
   <h2>Offline-Exporte und Teilen</h2>
   <p>Konvertierte 3D-Modelle (STL, 3MF, GLB, OBJ, PLY) entstehen offline im lokalen Cache und werden nur weitergegeben, wenn du aktiv eine Ziel-App im Android-Teilen-Dialog auswählst.</p>

@@ -72,7 +72,11 @@
 
   <h2>Local 3D model processing and recent history</h2>
   <p>MeshForge is an offline-first 3D CAD and mesh inspection tool. When you open STL, 3MF, OBJ, PLY, GLB, glTF, FBX, STEP, IGES, G-Code, point cloud, or archive files via the Android Storage Access Framework or Share Sheet, all parsing, topology checks, wall-thickness ray-casting, mesh repair, thumbnail rendering, and file conversions are processed 100% locally on your Android device.</p>
-  <p>MeshForge never uploads your 3D models or CAD files to external servers, requires no user account, and runs no first-party analytics or crash tracking. Locally generated thumbnails and recent model metadata are stored strictly in private app storage on your device. MeshForge requests no camera, location, contacts, health, or microphone permissions.</p>
+  <p>MeshForge never uploads your 3D models or CAD files to external servers, requires no user account, and runs no first-party analytics or crash tracking. Locally generated thumbnails and recent model metadata are stored strictly in private app storage on your device. MeshForge requests no location, contacts, health, or microphone permissions.</p>
+
+  <h2>Optional AR 1:1 camera preview &amp; local LAN printer upload</h2>
+  <p>The optional <strong>AR 1:1 Scale</strong> view requests camera permission solely on-device via Google ARCore so you can place and inspect the active 3D model on a real table at true 1:1 millimeter scale. No camera images or video are recorded, stored, or transmitted.</p>
+  <p>If you configure a local network 3D printer (OctoPrint, Klipper / Moonraker, or Bambu LAN) in Settings, MeshForge sends the exported model directly over your local Wi-Fi/LAN to the printer IP address and port you entered, using only the API key or access code stored locally on your device.</p>
 
   <h2>Offline exports and sharing</h2>
   <p>Converted 3D files (STL, 3MF, GLB, OBJ, PLY) are created offline in local cache and shared only when you explicitly choose a target app via the Android Share Sheet. That third-party target app processes any shared file under its own privacy terms.</p>
